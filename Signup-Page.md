@@ -16,5 +16,32 @@ For the navigation, the page has a simple Home button to cancel the signup and j
 
 The logic behind the inputs is setup with a POST method. This is important for security since we are dealing with passwords. This points directly to /auth/signup which is where our backend handles the data for the created account. 
 
+```suggestion
+        <form method="post" action="/auth/signup">
+```
+
+Following this line of code there is four inputs the user has to enter. This is done by the 
+
+```suggestion
+            <div class="username">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" required>
+            </div>
+
+            <div class="password">
+                <label for="password">Password</label>
+                <input type="text" id="password" name="password" required>
+            </div>
+
+            <div class="dob">
+                <label for="dob">Enter your Date of Birth</label>
+                <input type="date" id="dob" name="dob" required>
+            </div>
+
+            <div class="tos">
+                <label for="tos">Do you agree to the terms of service?</label>
+                <input type="checkbox" id="tos" name="tos" required>
+            </div>
+```
 
 
