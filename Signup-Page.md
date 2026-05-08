@@ -48,7 +48,11 @@ There is four different inputs available, Username, Password, Date of Birth and 
 
 As you also can see, they are all divided by the <div> element with their respective class aatributes to define each single one of them. 
 
-Finally we have have a 
+Finally we have have a simple "Submit" button with the class standardButton. 
+
+```suggestion
+            <button class="standardButton">Signup</button>
+```
 
 
 
