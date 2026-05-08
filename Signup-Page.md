@@ -1,2 +1,6 @@
-https://github.com/SonnyVincenzo/SoftwareDevelopment_Project_NodeJs_SocialMedia/blob/41d097acc85a698e6c434e8e5a7617fe7cb134e2/private/templates/signup.html#L10-L13
-
+```suggestion
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/public/css/signup.css">
+    <title>Signup</title>
+```
