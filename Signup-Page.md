@@ -1,6 +1,3 @@
-```suggestion
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="/public/css/signup.css">
-    <title>Signup</title>
-```
+# Overview
+
+The Signup page allows the user to create accounts on the Social Media App. The page is very straightforward and designed to be easy to use but also functional.
