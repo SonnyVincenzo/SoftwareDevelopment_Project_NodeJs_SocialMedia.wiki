@@ -20,7 +20,7 @@ The logic behind the inputs is setup with a POST method. This is important for s
         <form method="post" action="/auth/signup">
 ```
 
-Following this line of code there is four inputs the user has to enter. This is done by the 
+Following this line of code there is four inputs the user has to enter. This is done by the "required" tag. There is also a backup handler in place called signupHandler that is gonna deal with the more technical details about the inputs. For example if you enter the same username as another user. 
 
 ```suggestion
             <div class="username">
@@ -43,5 +43,13 @@ Following this line of code there is four inputs the user has to enter. This is 
                 <input type="checkbox" id="tos" name="tos" required>
             </div>
 ```
+
+There is four different inputs available, Username, Password, Date of Birth and the Terms of Service checkbox. The Username and Password are both defined by the input type "text". While Date of birth uses "date" to make it easier to enter the wanted date. Finally the terms of service uses a "checkbox". 
+
+As you also can see, they are all divided by the <div> element with their respective class aatributes to define each single one of them. 
+
+Finally we have have a 
+
+
 
 
