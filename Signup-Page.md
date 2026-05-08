@@ -1,0 +1,2 @@
+https://github.com/SonnyVincenzo/SoftwareDevelopment_Project_NodeJs_SocialMedia/blob/41d097acc85a698e6c434e8e5a7617fe7cb134e2/private/templates/signup.html#L10-L13
+
