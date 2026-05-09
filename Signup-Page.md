@@ -49,7 +49,7 @@ Following this line of code there is four inputs the user has to enter. This is 
 
 There is four different inputs available, Username, Password, Date of Birth and the Terms of Service checkbox. The Username and Password are both defined by the input type "text". While Date of birth uses "date" to make it easier to enter the wanted date. Finally the terms of service uses a "checkbox". 
 
-As you also can see, they are all divided by the <div> element with their respective class aatributes to define each single one of them. 
+As you also can see, they are all divided by the "<div>" element with their respective class aatributes to define each single one of them. 
 
 Finally we have have a simple "Submit" button with the class standardButton. 
 
