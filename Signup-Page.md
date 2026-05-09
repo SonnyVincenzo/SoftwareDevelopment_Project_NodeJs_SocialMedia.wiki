@@ -2,6 +2,9 @@
 
 The Signup page allows the user to create accounts on the Social Media App. The page is very straightforward and designed to be easy to use but also functional.
 
+<img width="800" height="500" alt="Skärmbild 2026-05-09 152914" src="https://github.com/user-attachments/assets/172601ab-d61f-437a-aba8-795b79384e78" />
+
+
 # **Features**
 
 For the navigation, the page has a simple Home button to cancel the signup and just go back to the Home Page. It uses a <nav> (Navigation) attribute to reference the home page.
@@ -53,6 +56,8 @@ Finally we have have a simple "Submit" button with the class standardButton.
 ```suggestion
             <button class="standardButton">Signup</button>
 ```
+
+
 
 
 
